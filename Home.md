@@ -2,17 +2,23 @@
 
 Wikis provide a place in your repository to lay out the roadmap of your project, show the current status, and document software better, together.
 
-## About This Project
+## Overview
 
-This repository marks the beginning of my journey into the realms of project management and business analysis. Here, I'll be sharing various projects, learning experiences, and resources that I encounter along the way.
+This repository marks the beginning of my journey into project management and business analysis. Here, I'll be sharing various projects, learning experiences, and resources that I encounter along the way.
 
 ## Table of Contents
 
-- [Project Roadmap](https://github.com/your-username/my-first-repo/wiki/Project-Roadmap)
-- [Current Status](https://github.com/your-username/my-first-repo/wiki/Current-Status)
-- [Documentation](https://github.com/your-username/my-first-repo/wiki/Documentation)
-- [Contact Information](https://github.com/your-username/my-first-repo/wiki/Contact-Information)
+- [Project Roadmap](./Project-Roadmap)
+- [Current Status](./Current-Status)
+- [Documentation](./Documentation)
+- [Learning Resources](./Learning-Resources)
+- [Contact](./Contact)
 
-## Get Started
+---
 
-To get started with this project, check out the [Project Roadmap](https://github.com/your-username/my-first-repo/wiki/Project-Roadmap) to see our plans and milestones.
+## Let's Collaborate!
+
+I’m always open to collaboration and learning from others. Feel free to reach out if you have any questions or suggestions!
+
+- **Email:** [aniket84k@gmail.com](mailto:aniket84k@gmail.com)
+- **LinkedIn:** [Aniket Khodankar](https://www.linkedin.com/in/aniket-khodankar-analysts)
