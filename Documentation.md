@@ -1,31 +1,33 @@
 # Documentation
 
-This page provides detailed documentation for the My-First-Repo project, including tutorials, guides, and reference materials.
+## Introduction
 
-## Tutorials
+This page provides detailed documentation for the various projects and tasks within this repository.
 
-- **Getting Started with Project Management:**
-  - Overview of PMP, PMI-PBA, and CSM methodologies.
-  - Key concepts and best practices.
+## Sections
 
-- **Business Analysis Techniques:**
-  - Introduction to business analysis.
-  - Step-by-step guides for applying techniques.
+### 1. Project Management Tools
+- Overview
+- Tools and Techniques
+- Best Practices
 
-- **Data Visualization with Tableau and Power BI:**
-  - Tutorials on creating visualizations.
-  - Tips and tricks for effective data presentation.
+### 2. Business Analysis Techniques
+- Methods
+- Case Studies
+- Tools
 
-## Reference Materials
+### 3. Data Visualization Projects
+- Project Descriptions
+- Visualizations
+- Insights
 
-- **Project Management Resources:**
-  - Links to online courses, books, and articles.
-  - Recommended tools and software.
+## How to Contribute
 
-- **Business Analysis Resources:**
-  - Key reference materials and templates.
-  - Recommended readings and case studies.
+- Fork the repository
+- Create a new branch
+- Make your changes
+- Submit a pull request
 
-- **Data Visualization Resources:**
-  - Best practices for creating visualizations.
-  - Sample projects and inspiration.
+---
+
+For detailed instructions, please refer to the [GitHub Guide on Contributing](https://docs.github.com/en/get-started/quickstart/contributing-to-projects).
