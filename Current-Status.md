@@ -1,27 +1,28 @@
 # Current Status
 
-This page provides the current status of the My-First-Repo project, including progress updates and key accomplishments.
+## Overview
 
-## Progress Updates
+This page provides the current status of the projects and tasks within this repository.
 
-- **Initial Setup:**
-  - GitHub repository created and initialized.
-  - README file and basic wiki pages set up.
+## Active Projects
 
-- **Project Management Learning:**
-  - Enrolled in PMP, PMI-PBA, and CSM courses.
-  - Completed initial modules and started applying concepts.
+### 1. Initial Setup
+- Repository created ✔️
+- README and LICENSE added ✔️
+- Wiki set up ✔️
 
-- **Business Analysis Learning:**
-  - Studied initial business analysis techniques.
-  - Applied techniques to real-world scenarios.
+### 2. Project Management Tools
+- Research: In Progress
+- Documentation: Pending
 
-- **Data Visualization Projects:**
-  - Created initial projects using Tableau and Power BI.
-  - Documented process and shared insights.
+### 3. Business Analysis Techniques
+- Exploration: Not Started
+- Documentation: Not Started
 
-## Accomplishments
+### 4. Data Visualization Projects
+- Project Planning: Not Started
+- Implementation: Not Started
 
-- Successfully set up a structured and informative GitHub repository.
-- Made significant progress in project management and business analysis learning.
-- Developed and documented data visualization projects.
+## Recent Updates
+
+- **[19/07/2024]**: Repository and wiki created.
